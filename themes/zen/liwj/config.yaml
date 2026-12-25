@@ -32,7 +32,7 @@ params:
   dateformat: "2 January, 2006"
   favicon: "apple-touch-icon.png"
   feedlinks: true
-  footer: "The meaning of world is the separation of wish and fact.   ---- Kurt Gödel"
+footer: "The meaning of the world is the separation of wish and fact. — Kurt Gödel  \n 庐山烟雨浙江潮，未至千般恨不消。到得还来别无事，庐山烟雨浙江潮。 — 苏轼"
   icon: "apple-touch-icon.png"
   image: "apple-touch-icon.png"
   imageMaxWidth: 400

@@ -3,7 +3,7 @@ title: "Teaching"
 
 ---
 ## Instructor 
-
+- **Logic and Foundation I and II** (undergraduate), Autumn 2026, Spring 2027, BIMSA
 - **Logic, Games and Automata I and II (逻辑，博弈与自动机)** (graduate), Autumn 2025, Spring 2026, BIMSA
 - **Automata Theory and Formal Languages (自动机理论与形式语言)** (graduate), Spring 2025, BIMSA
 
