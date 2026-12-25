@@ -45,7 +45,7 @@ Liu and Tanaka (2007) characterized the eigen-distributions that achieve distrib
 
 ## Operations Management
 
-Many years ago, I moved from management science and engineering to mathematical logic in search of pure, uncompromised rationality, away from the many external variables of the real world. Now I see the beauty in both.
+Many years ago, I moved from management science and engineering to mathematical logic in search of pure rationality, free from the many external variables of the real world. Now I see the beauty in both.
 
 - Bi-objective energy-efficient scheduling in a *seru* production system considering reconfiguration of *seru*s, *Sustainable Computing: Informatics and Systems*, 39 (2023), 100900. (with J. Lian, G. Pu, P. Zhang)
 - Task dispatching in reconfigurable *seru* production systems to minimize total earliness and tardiness, *European Journal of Industrial Engineering*, 16(3) (2022), pp. 241–267. (with J. Lian, C. Liu, J. Su, H. Xue)
