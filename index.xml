@@ -1,1 +1,62 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title/><link>https://example.org/</link><description>Recent content on</description><generator>Hugo</generator><language>en</language><atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml"/></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Wenjuan Li</title><link>https://cardinalc.github.io/personalweb/</link><description>Recent content on Wenjuan Li</description><generator>Hugo -- gohugo.io</generator><language>en-GB</language><atom:link href="https://cardinalc.github.io/personalweb/index.xml" rel="self" type="application/rss+xml"/><item><title>Research</title><link>https://cardinalc.github.io/personalweb/research/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://cardinalc.github.io/personalweb/research/</guid><description>&lt;h2 id="mathematical-logic-and-theory-of-computation">Mathematical Logic and Theory of Computation&lt;/h2>
+&lt;p>I am interested in the interaction of logic, games, and automata.&lt;/p>
+&lt;h3 id="infinite-games">Infinite Games&lt;/h3>
+&lt;p>The &lt;em>determinacy&lt;/em> of Gale-Stewart games (&lt;em>i.e.&lt;/em>, the property that one of the two players has a winning strategy) has been intensively studied. A celebrated result due to D. A. Martin (1975) states that all Gale-Stewart games with Borel winning sets are determined.&lt;/p>
+&lt;p>On the other hand, winning sets can also be defined by automata. Büchi-Landweber (1969) and Walukiewicz (2001) constructed winning strategies for infinite games whose winning sets are $\omega$-languages accepted by deterministic finite or pushdown automata. Finkel (2013) further studied infinite games whose winning sets are $\omega$-languages accepted by nondeterministic pushdown automata and proved that such games are not determined even within $\mathsf{ZFC}$.&lt;/p>
+&lt;p>We downscale Finkel&amp;rsquo;s results to lower-level $\omega$-languages, investigating the determinacy strength of infinite games whose winning sets are recognized by nondeterministic pushdown automata with various acceptance conditions, such as safety, reachability, and co-Büchi conditions. In terms of reverse mathematics, the determinacy strength of such games is measured by the complexity of the winning strategies required. Noticing the resemblance between infinite games recognized by nondeterministic pushdown automata and those recognized by 2-stack deterministic visibly pushdown automata (2DVPA) with the same acceptance conditions, we first studied the determinacy of games recognized by 2DVPA and their nondeterministic counterparts, and then established their relation to games recognized by nondeterministic pushdown automata.&lt;/p>
+&lt;p>We also extended our study to the determinacy strength of $\omega$-languages accepted by variants of probabilistic automata. Probabilistic automata are a natural extension of nondeterministic automata in which nondeterminism is replaced by probabilistic transitions. In this setting, acceptance of an infinite word is evaluated not only by the usual acceptance conditions but also by its probability, characterized by probabilistic semantics. Currently, we are considering extending this work to weak probabilistic automata. By integrating this with our study of the modal $\mu$-calculus, we aim to explore the fine hierarchical structures within these languages.&lt;/p>
+&lt;ul>
+&lt;li>Wenjuan Li and Kazuyuki Tanaka, Determinacy of probabilistic $\omega$-languages with strict threshold semantics, &lt;em>RIMS Kokyuroku&lt;/em> (2024).&lt;/li>
+&lt;li>Wenjuan Li and Kazuyuki Tanaka, Second-order logic and related systems: a game-semantical perspective, &lt;em>Mathematical Logic and its Applications (SAML 2022)&lt;/em>, &lt;em>RIMS Kokyuroku&lt;/em>, 2233 (2022), pp. 1-19.&lt;/li>
+&lt;li>Wenjuan Li and Kazuyuki Tanaka, The determinacy strength of pushdown $\omega$-languages, &lt;em>RAIRO - Theoretical Informatics and Applications&lt;/em>, 51 (2017), pp. 29-50.&lt;/li>
+&lt;li>Wenjuan Li, Shohei Okisaka, and Kazuyuki Tanaka, Infinite games recognized by 2-stack visibly pushdown automata, &lt;em>RIMS Kokyuroku&lt;/em>, 1950 (2015), pp. 121-137.&lt;/li>
+&lt;/ul>
+&lt;h3 id="modal-mu-calculus">Modal $\mu$-calculus&lt;/h3>
+&lt;p>The modal $\mu$-calculus, an extension of modal logic with greatest and least fixpoint operators ($\mu$/$\nu$), is closely related to tree automata and parity games, and has wide applications in theoretical computer science due to its monotone iteration property. One fundamental issue is the &lt;em>complexity measures&lt;/em> of formulas in the modal $\mu$-calculus, such as alternation depth and the number of variables-that is, whether more alternations of $\mu$/$\nu$ or more variables are necessary to express certain complex properties. The alternation hierarchy ($\Sigma^{\mu}_n$/$\Pi^{\mu}_n$, $n \in \mathbb{N}$) and the variable hierarchy were proved to be strict, respectively, over the class of all transition systems (Bradfield, 1998; Berwanger, Grädel, and Lenzi, 2007).&lt;/p>
+&lt;p>We studied the one-variable fragment of the modal $\mu$-calculus and the weak modal $\mu$-calculus (which is essentially $\Sigma^{\mu}_2 \cap \Pi^{\mu}_2$ in the alternation hierarchy). Our proof of strictness relies on weak parity games.&lt;/p>
+&lt;p>Recently, we introduced a fine constructive framework-the weak alternation hierarchy and its generalizations-based on capture-free simultaneous substitutions. To establish the semantic strictness of these hierarchies, we reduce the evaluation games to a specific class of parity games whose winning regions are witnessed by certain formulas within our hierarchy. By iterating this construction, we conjecture that the syntactic hierarchy of the modal $\mu$-calculus attains height $\omega^\omega$.&lt;/p>
+&lt;ul>
+&lt;li>Wenjuan Li, Leonard Pacheco, and Kazuyuki Tanaka, A fine hierarchy for the alternation-free modal $\mu$-calculus, &lt;em>RIMS Kokyuroku&lt;/em> (2026).&lt;/li>
+&lt;li>Leonard Pacheco, Wenjuan Li, and Kazuyuki Tanaka, On one-variable fragments of modal $\mu$-calculus, in &lt;em>Computability Theory and Foundations of Mathematics&lt;/em>, World Scientific, 2022, pp. 17-45.&lt;/li>
+&lt;li>Wenjuan Li, Yasuhiko Omata, and Kazuyuki Tanaka, Alternation hierarchies and fragments of modal $\mu$-calculus, &lt;em>RIMS Kokyuroku&lt;/em>, 2083 (2018), pp. 98-110.&lt;/li>
+&lt;/ul>
+&lt;h3 id="query-complexity-of-game-trees">Query Complexity of Game Trees&lt;/h3>
+&lt;p>The evaluation of game trees-especially Boolean AND-OR trees-lays a crucial role in artificial intelligence and provides a game-theoretic technique for designing and analyzing randomized algorithms (Yao, 1977; Saks and Wigderson, 1986).&lt;/p>
+&lt;p>Liu and Tanaka (2007) characterized the eigen-distributions that achieve distributional complexity and proved the uniqueness of the eigen-distribution for uniform binary trees. We generalized these results to balanced and even general multi-branching trees via weighted game trees.&lt;/p>
+&lt;ul>
+&lt;li>Kazuyuki Tanaka, NingNing Peng, Weiguang Peng, and Wenjuan Li, The equilibria of independent distributions on unbalanced game trees, &lt;em>Computational and Applied Mathematics&lt;/em>, 43(5) (2024), 267.&lt;/li>
+&lt;li>Shohei Okisaka, Weiguang Peng, Wenjuan Li, and Kazuyuki Tanaka, The eigen-distribution of weighted game trees, &lt;em>Lecture Notes in Computer Science&lt;/em>, 10627 (2017), pp. 286-297.&lt;/li>
+&lt;li>Weiguang Peng, Shohei Okisaka, Wenjuan Li, and Kazuyuki Tanaka, The uniqueness of eigen-distribution under non-directional algorithms, &lt;em>IAENG International Journal of Computer Science&lt;/em>, 43 (2016), pp. 318-325.&lt;/li>
+&lt;/ul>
+&lt;h2 id="operations-management">Operations Management&lt;/h2>
+&lt;p>Many years ago, I moved from management science and engineering to mathematical logic in search of pure, uncompromised rationality, away from the many external variables of the real world. Now I see the beauty in both.&lt;/p>
+&lt;ul>
+&lt;li>Bi-objective energy-efficient scheduling in a &lt;em>seru&lt;/em> production system considering reconfiguration of &lt;em>seru&lt;/em>s, &lt;em>Sustainable Computing: Informatics and Systems&lt;/em>, 39 (2023), 100900. (with J. Lian, G. Pu, P. Zhang)&lt;/li>
+&lt;li>Task dispatching in reconfigurable &lt;em>seru&lt;/em> production systems to minimize total earliness and tardiness, &lt;em>European Journal of Industrial Engineering&lt;/em>, 16(3) (2022), pp. 241–267. (with J. Lian, C. Liu, J. Su, H. Xue)&lt;/li>
+&lt;li>A multi-skilled worker assignment problem in &lt;em>seru&lt;/em> production systems considering the worker heterogeneity, &lt;em>Computers &amp;amp; Industrial Engineering&lt;/em>, 118 (2018), pp. 366–382. (with J. Lian, C. Liu, Y. Yin)&lt;/li>
+&lt;li>Effects of key enabling technologies for &lt;em>seru&lt;/em> production on sustainable performance, &lt;em>Omega - The International Journal of Management Science&lt;/em>, 66 (2017), pp. 290–307. (with X. Zhang, C. Liu, S. Evans, Y. Yin)&lt;/li>
+&lt;li>Formation of independent manufacturing cells with the consideration of multiple identical machines, &lt;em>International Journal of Production Research&lt;/em>, 52 (2014), pp. 1363–1400. (with J. Lian, C. Liu, W. Li, S. Evans, Y. Yin)&lt;/li>
+&lt;li>Reconfiguration of assembly systems: from conveyor assembly line to &lt;em>seru&lt;/em>s, &lt;em>Journal of Manufacturing Systems&lt;/em>, 31 (2012), pp. 312-325. (with C. Liu, J. Lian, Y. Yin)&lt;/li>
+&lt;li>Decision making on production mode selection for manufacturing enterprises under two types of market structure (in Chinese), &lt;em>Systems Engineering - Theory &amp;amp; Practice&lt;/em>, 33 (2012), pp. 49–59. (C. Liu, Y. Bai, J. Lian, Y. Yin)&lt;/li>
+&lt;/ul></description></item><item><title>Teaching</title><link>https://cardinalc.github.io/personalweb/teaching/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://cardinalc.github.io/personalweb/teaching/</guid><description>&lt;h2 id="instructor">Instructor&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>Logic and Foundation I and II&lt;/strong> (undergraduate), Autumn 2026, Spring 2027, BIMSA&lt;/li>
+&lt;li>&lt;strong>Logic, Games and Automata I and II (逻辑，博弈与自动机)&lt;/strong> (graduate), Autumn 2025, Spring 2026, BIMSA&lt;/li>
+&lt;li>&lt;strong>Automata Theory and Formal Languages (自动机理论与形式语言)&lt;/strong> (graduate), Spring 2025, BIMSA&lt;/li>
+&lt;/ul>
+&lt;h2 id="teaching-assistant">Teaching Assistant&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>&lt;a href="https://hep.tsinghua.edu.cn/~liwj/">Logic and Computation I and II&lt;/a>&lt;/strong> (graduate), Autumn 2022, Spring 2023, Autumn 2024, BIMSA&lt;/li>
+&lt;li>&lt;strong>Logic and Foundation I and II&lt;/strong> (graduate), Autumn 2023, Spring 2024, BIMSA&lt;/li>
+&lt;li>&lt;strong>Big Data Methods in Experimental Physics&lt;/strong> (undergraduate), Summer 2021, Tsinghua University&lt;/li>
+&lt;li>&lt;strong>Inventory Thoery&lt;/strong> (graduate), Spring 2020, Nanyang Technological University, Singapore&lt;/li>
+&lt;li>&lt;strong>Corporate Sustainability: Strategies, Innovations and Methodologies&lt;/strong> (MBA), Autumn 2019, Nanyang Technological University, Singapore&lt;/li>
+&lt;li>&lt;strong>Probability and Statistics&lt;/strong> (undergraduate), Autumn 2018, Nanyang Technological University, Singapore
+Teaching evaluations: 4.65 / 5 and 4.64 / 5&lt;/li>
+&lt;li>&lt;strong>Probabilistic Methods in Operations Research&lt;/strong> (undergraduate), Autumn 2018, Nanyang Technological University, Singapore&lt;/li>
+&lt;li>&lt;strong>Mathematical Computer Science A and B&lt;/strong> (undergraduate), Autumn 2016 - Spring 2017, Tohoku University, Japan&lt;/li>
+&lt;/ul>
+&lt;h2 id="undergraduate-mentor">Undergraduate mentor&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>Qiuzhen Yiyou Scholar (求真益友)&lt;/strong>, Spring 2023, Qiuzhen Collage, Tsinghua University&lt;/li>
+&lt;/ul></description></item></channel></rss>
