@@ -38,7 +38,7 @@ jobs:
 
         with:
 
-          hugo-version: 'latest'
+          hugo-version: '0.131.0'
 
           extended: true
 
