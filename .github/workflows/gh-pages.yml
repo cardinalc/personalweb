@@ -46,7 +46,7 @@ jobs:
 
       - name: Build
 
-        run: hugo --minify --config themes/zen/liwj/config.yaml --themesDir themes -c themes/zen/liwj/content
+        run: hugo --minify -s themes/zen/liwj --themesDir "$PWD/themes" -d "$PWD/public"
 
 
 
